@@ -4,12 +4,12 @@
 Venho do universo de projetos e design, então cuido da estrutura, da usabilidade e do detalhe desde o primeiro componente.
 
 ## 🛠️ Tecnologias
-[![My Skills](https://skillicons.dev/icons?i=js,next,figma,react,vue,lua,python,supabase,firebase,node)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,next,figma,react,vue,lua,python,java,supabase,firebase,nodejs,notion,tailwind,ts,vite)](https://skillicons.dev)
 
 ## 🚀 Projetos em destaque
 - **[Gerador de Orçamentos](https://github.com/NickValle/Gerador-Orcamentos)** | Gera orçamentos profissionais em PDF para a empresa do meu pai. JavaScript + jsPDF. [Ver online](https://gerador-orcamentos-eta.vercel.app)
 - **[Pixelin - Monitor de ciclo menstrual](https://github.com/NickValle/Pixelin-monitor-cycle)** | software que monitora o ciclo menstrual, ovulacao, ciclo fertil. Com a interface voltada pro lado pixel 👾 [Ver no ar](https://pixelin.vercel.app)
-- **[Projeto 3]()** | uma linha dizendo o que faz
+- **[Bardou](https://github.com/NickValle/Bardou/tree/main)** | Que Pássaro É Esse?? **Em desenvolvimento**
 
 ## 🎨 Além do código
 Também atuo com projetos de arquitetura, representação gráfica e design gráfico, o que me ajuda a pensar em interfaces com mais atenção a layout, hierarquia e consistência visual.
