@@ -4,16 +4,7 @@
 Venho do universo de projetos e design, então cuido da estrutura, da usabilidade e do detalhe desde o primeiro componente.
 
 ## 🛠️ Tecnologias
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white)
-![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Supabase](https://img.shields.io/badge/Supabase-%233ECF8E.svg?style=for-the-badge&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23DD2C00.svg?style=for-the-badge&logo=firebase&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-%236DA55F.svg?style=for-the-badge&logo=node.js&logoColor=white)
-
+[![My Skills](https://skillicons.dev/icons?i=js,next,figma,react,vue,lua,python,supabase,firebase,node)](https://skillicons.dev)
 
 ## 🚀 Projetos em destaque
 - **[Gerador de Orçamentos](https://github.com/NickValle/Gerador-Orcamentos)** | Gera orçamentos profissionais em PDF para a empresa do meu pai. JavaScript + jsPDF. [Ver online](https://gerador-orcamentos-eta.vercel.app)
