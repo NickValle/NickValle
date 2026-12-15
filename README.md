@@ -7,7 +7,7 @@ Venho do universo de projetos e design, então cuido da estrutura, da usabilidad
 [![My Skills](https://skillicons.dev/icons?i=js,next,figma,react,vue,lua,python,java,supabase,firebase,nodejs,notion,tailwind,ts,vite)](https://skillicons.dev)
 
 ## 🚀 Projetos em destaque
-- **[Nos Dois]([https://github.com/NickValle/Gerador-Orcamentos](https://lp.nosdois.app))** | O Nós Dois é a plataforma feita para casais que querem organizar o casamento de forma simples, bonita e do seu jeito. Contagem regressiva, lista de presentes e gestão de convidados em um só lugar.
+- **[Nos Dois](https://lp.nosdois.app)** | O Nós Dois é a plataforma feita para casais que querem organizar o casamento de forma simples, bonita e do seu jeito. Contagem regressiva, lista de presentes e gestão de convidados em um só lugar.
 - **[Gerador de Orçamentos](https://github.com/NickValle/Gerador-Orcamentos)** | Gera orçamentos profissionais em PDF para a empresa do meu pai. JavaScript + jsPDF. [Ver online](https://gerador-orcamentos-eta.vercel.app)
 - **[Pixelin - Monitor de ciclo menstrual](https://github.com/NickValle/Pixelin-monitor-cycle)** | software que monitora o ciclo menstrual, ovulacao, ciclo fertil. Com a interface voltada pro lado pixel 👾 [Ver no ar](https://pixelin.vercel.app)
 - **[Bardou](https://github.com/NickValle/Bardou/tree/main)** | Que Pássaro É Esse?? **Em desenvolvimento**
