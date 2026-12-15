@@ -24,4 +24,4 @@ Venho do universo de projetos e design, então cuido da estrutura, da usabilidad
 Também atuo com projetos de arquitetura, representação gráfica e design gráfico, o que me ajuda a pensar em interfaces com mais atenção a layout, hierarquia e consistência visual.
 
 ## 📫 Contato
-[LinkedIn]([www.linkedin.com/in/nicole-aparecida-do-valle-gurgel](https://www.linkedin.com/in/nicole-aparecida-do-valle-gurgel)) · [E-mail](mailto:contato.nicolevalegurgel@gmail.com)
+[E-mail](mailto:contato.nicolevalegurgel@gmail.com)
