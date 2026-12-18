@@ -1,6 +1,6 @@
 # Olá, eu sou a Nick 👋
 
-**Desenvolvedora Full Stack Jr** em busca da primeira oportunidade em **front-end** ou **full stack com JavaScript**.
+**Desenvolvedora Full Stack Jr** em busca da primeira oportunidade em **front-end** ou **full stack com JavaScript**. <br><br> Formada em Gestão da Tecnologia da Informação (Estácio), focada em aplicações web modernas com React, TypeScript, JavaScript, Tailwind CSS e Node.js.<br><br>Com bagagem em projetos e design gráfico, uno código limpo, usabilidade e cuidado visual do protótipo no Figma até o deploy.
 Venho do universo de projetos e design, então cuido da estrutura, da usabilidade e do detalhe desde o primeiro componente.
 
 ## 🛠️ Tecnologias
@@ -17,49 +17,6 @@ Também atuo com projetos de arquitetura, representação gráfica e design grá
 
 ## 📫 Contato
 [E-mail](mailto:contato.nicolevalegurgel@gmail.com)
-
-
-<h1 data-importer="text" align="center">Hey 👋What's Up?</h1>
-
-###
-
-<p data-importer="text" align="left">Desenvolvedora Full Stack Júnior formada em Gestão da Tecnologia da Informação (Estácio), focada em aplicações web modernas com React, TypeScript, JavaScript, Tailwind CSS e Node.js.<br><br>Com bagagem em projetos e design gráfico, uno código limpo, usabilidade e cuidado visual do protótipo no Figma até o deploy.</p>
-
-###
-
-<div data-importer="techs" align="center">
-  <img src="https://skillicons.dev/icons?i=ts" height="60" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nextjs" height="60" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="60" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vite" height="60" alt="vite logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vercel" height="60" alt="vercel logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vue" height="60" alt="vuejs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=js" height="60" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nodejs" height="60" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=figma" height="60" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=react" height="60" alt="react logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=lua" height="60" alt="lua logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=java" height="60" alt="java logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=supabase" height="60" alt="supabase logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=firebase" height="60" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=notion" height="60" alt="notion logo"  />
-</div>
 
 ###
 
