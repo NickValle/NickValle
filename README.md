@@ -11,10 +11,14 @@ Venho do universo de projetos e design, então cuido da estrutura, da usabilidad
 [![My Skills](https://skillicons.dev/icons?i=js,next,figma,react,vue,lua,python,java,supabase,firebase,nodejs,notion,tailwind,ts,vite)](https://skillicons.dev)
 
 ## 🚀 Projetos em destaque
-- **[Nos Dois](https://lp.nosdois.app)** | O Nós Dois é a plataforma feita para casais que querem organizar o casamento de forma simples, bonita e do seu jeito. Contagem regressiva, lista de presentes e gestão de convidados em um só lugar.
-- **[Gerador de Orçamentos](https://github.com/NickValle/Gerador-Orcamentos)** | Gera orçamentos profissionais em PDF para a empresa do meu pai. JavaScript + jsPDF. [Ver online](https://gerador-orcamentos-eta.vercel.app)
-- **[Pixelin - Monitor de ciclo menstrual](https://github.com/NickValle/Pixelin-monitor-cycle)** | software que monitora o ciclo menstrual, ovulacao, ciclo fertil. Com a interface voltada pro lado pixel 👾 [Ver no ar](https://pixelin.vercel.app)
-- **[Bardou](https://github.com/NickValle/Bardou/tree/main)** | Que Pássaro É Esse?? **Em desenvolvimento**
+
+| Ícone | Projeto & Descrição |
+| :---: | :--- |
+| <img src="https://github.com/user-attachments/assets/c592c38e-55df-4428-a239-0cb44272be7a" width="32" alt="Nós Dois" /> | **[Nos Dois](https://lp.nosdois.app)**<br>O Nós Dois é a plataforma feita para casais que querem organizar o casamento de forma simples, bonita e do seu jeito. Contagem regressiva, lista de presentes e gestão de convidados em um só lugar. |
+| <img src="" width="32" alt="Gerador de Orçamentos" /> | **[Gerador de Orçamentos](https://github.com/NickValle/Gerador-Orcamentos)**<br>Gera orçamentos profissionais em PDF para a empresa do meu pai. JavaScript + jsPDF. • [Ver online](https://gerador-orcamentos-eta.vercel.app) |
+| <img src="https://github.com/user-attachments/assets/cde23820-6e45-4df0-afbe-92075d00ca2b" width="32" alt="Pixelin" /> | **[Pixelin - Monitor de ciclo menstrual](https://github.com/NickValle/Pixelin-monitor-cycle)**<br>Software que monitora o ciclo menstrual, ovulação e ciclo fértil com interface pixel art 👾 • [Ver no ar](https://pixelin.vercel.app) |
+| <img src="https://github.com/user-attachments/assets/9b2c525c-c298-4e8b-b270-07b64339e1ac" width="40" alt="Bardou" /> | **[Bardou](https://github.com/NickValle/Bardou/tree/main)**<br>Que Pássaro É Esse?? *(Em desenvolvimento)* |
+
 
 ## 🎨 Além do código
 Também atuo com projetos de arquitetura, representação gráfica e design gráfico, o que me ajuda a pensar em interfaces com mais atenção a layout, hierarquia e consistência visual.
