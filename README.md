@@ -1,6 +1,6 @@
 <img width="1920" height="1080" alt="capa github" src="https://github.com/user-attachments/assets/c6b0e73e-9683-4493-940c-a86847e6b08a" />
 
-## **Desenvolvedora Full Stack Jr** em busca da primeira oportunidade em **front-end** ou **full stack
+## Desenvolvedora Full Stack Jr em busca da primeira oportunidade em front-end ou full stack
 
 Formada em Gestão da Tecnologia da Informação na Estácio, focada em aplicações web modernas com React, TypeScript, JavaScript, Tailwind CSS e Node.js.
 
