@@ -15,7 +15,7 @@ Venho do universo de projetos e design, então cuido da estrutura, da usabilidad
 | Ícone | Projeto & Descrição |
 | :---: | :--- |
 | <img src="https://github.com/user-attachments/assets/c592c38e-55df-4428-a239-0cb44272be7a" width="32" alt="Nós Dois" /> | **[Nos Dois](https://lp.nosdois.app)**<br>O Nós Dois é a plataforma feita para casais que querem organizar o casamento de forma simples, bonita e do seu jeito. Contagem regressiva, lista de presentes e gestão de convidados em um só lugar. |
-| <img src="" width="32" alt="Gerador de Orçamentos" /> | **[Gerador de Orçamentos](https://github.com/NickValle/Gerador-Orcamentos)**<br>Gera orçamentos profissionais em PDF para a empresa do meu pai. JavaScript + jsPDF. • [Ver online](https://gerador-orcamentos-eta.vercel.app) |
+| <img src="" width="32" alt="Gerador de Orçamentos" /> | **[Gerador de Orçamentos](https://github.com/NickValle/faz-um-orcamento-ai)**<br>Gera orçamentos profissionais em PDF para a empresa do meu pai. JavaScript + jsPDF. • [Ver online](https://faz-um-orcamento-ai.onrender.com/) |
 | <img src="https://github.com/user-attachments/assets/cde23820-6e45-4df0-afbe-92075d00ca2b" width="32" alt="Pixelin" /> | **[Pixelin - Monitor de ciclo menstrual](https://github.com/NickValle/Pixelin-monitor-cycle)**<br>Software que monitora o ciclo menstrual, ovulação e ciclo fértil com interface pixel art 👾 • [Ver no ar](https://pixelin.vercel.app) |
 | <img src="https://github.com/user-attachments/assets/9b2c525c-c298-4e8b-b270-07b64339e1ac" width="40" alt="Bardou" /> | **[Bardou](https://github.com/NickValle/Bardou/tree/main)**<br>Que Pássaro É Esse?? *(Em desenvolvimento)* |
 
