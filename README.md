@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="capa github" src="https://github.com/user-attachments/assets/c6b0e73e-9683-4493-940c-a86847e6b08a" />
+<img width="1920" height="1080" alt="capa github daruma" src="https://github.com/user-attachments/assets/a300b300-5776-48de-a434-27b471b030e4" />
 
 ## Desenvolvedora Full Stack Jr em busca da primeira oportunidade em front-end ou full stack
 
@@ -58,7 +58,7 @@ Também atuo com projetos de arquitetura, representação gráfica e design grá
 
 ###
 
-<img width="1920" height="576" alt="agradecimentos github" src="https://github.com/user-attachments/assets/e580b38c-738a-42d8-8802-92ac8ab787d9" />
+<img width="1920" height="576" alt="agradecimento github" src="https://github.com/user-attachments/assets/b827f248-42ce-4c20-b8df-66d0a2870d62" />
 
 
 
