@@ -1,3 +1,8 @@
+<p align="right">
+  <a href="README.md">🇧🇷 Português</a> ·
+  <a href="README.en.md">🇺🇸 English</a>
+</p>
+
 <img width="1920" height="1080" alt="capa github daruma" src="https://github.com/user-attachments/assets/609be033-c583-4ced-83c5-84d586085c6d" />
 
 ## Desenvolvedora Full Stack Jr em busca da primeira oportunidade em front-end ou full stack
@@ -7,8 +12,34 @@ Formada em Gestão da Tecnologia da Informação na Estácio, focada em aplicaç
 Com bagagem em projetos e design gráfico, uno código limpo, usabilidade e cuidado visual do protótipo no Figma até o deploy.
 Venho do universo de projetos e design, então cuido da estrutura, da usabilidade e do detalhe desde o primeiro componente.
 
-## 🛠️ Tecnologias
-[![My Skills](https://skillicons.dev/icons?i=js,next,figma,react,vue,lua,python,java,supabase,firebase,nodejs,notion,tailwind,ts,vite)](https://skillicons.dev)
+## 🛠️ Tecnologias e ferramentas
+<div align="left">
+  <img alt="Javascript" height="50" width="50" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Javascript.svg">
+  <img alt="NextJS" height="50" width="50" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/NextJS.svg">
+  <img alt="Figma" height="50" width="50" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Figma.svg">
+  <img alt="React" height="50" width="50" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/React.svg">
+
+  <img alt="Vue" height="50" width="50" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Vue.svg">
+  <img alt="Lua" height="50" width="50" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Lua.svg">
+  <img alt="Python" height="50" width="50" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Python.svg">
+  <img alt="Java" height="50" width="50" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Java.svg">
+  <img alt="Supabase" height="50" width="50" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Supabase.svg">
+  <img alt="Firebase" height="50" width="50" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Firebase.svg">
+  <img alt="NodeJS" height="50" width="50" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/NodeJS.svg">
+  <img alt="Notion" height="50" width="50" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Notion.svg">
+  <img alt="Trello" height="50" width="50" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Trello.svg">
+  <img alt="TailwindCSS" height="50" width="50" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/TailwindCSS.svg">
+  <img alt="Typescript" height="50" width="50" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Typescript.svg">
+  <img alt="Vite" height="50" width="50" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Vite.svg">
+</div>
+
+## Inteligência artificial
+
+<div align="left">
+  <img alt="Claude" height="50" width="50" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Claude.svg">
+  <img alt="Copilot" height="50" width="50" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Copilot.svg">
+  <img alt="Gemini" height="50" width="50" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Gemini.svg">
+</div>
 
 ## 🚀 Projetos em destaque
 
